@@ -21,7 +21,7 @@ Template:
 Status: in progress
 Updated: <date>
 
-> Decisions in this doc are final. Agents must not change or work around them. Report any conflict to the user, who decides.
+> Decisions in this doc are the user's and final. Agents must not change or work around them. Report any conflict to the user.
 
 ## Goal
 
@@ -48,10 +48,12 @@ When no open decision is left and the user confirms the summary, set the status 
 
 ## Decisions outside an interview
 
-A small decision made during other work goes in the same place. Add or rewrite one bullet in its subject's file and update the date. Never create a file for a single small decision.
+When the user makes a small decision during other work, it goes in the same place. Add or rewrite one bullet in its subject's file and update the date. Never create a file for a single small decision.
+
+Only the user's decisions go in these files. A choice the agent makes on its own is never recorded here and is never final. It goes in the commit message or PR body.
 
 ## Decisions are final
 
 A decision in the doc is final. Only the user can change it, by naming the decision and the change. When that happens, rewrite it in place and update the date.
 
-An agent that finds a decision wrong, outdated, or in conflict with the code must not change the decision or work around it. It tells the user which decision, what conflicts, and what it suggests, then waits.
+An agent that finds a decision wrong, outdated, or in conflict with the code must not change the decision or work around it. It tells the user which decision, what conflicts, and what it suggests, then goes on with the work the conflict doesn't affect.
